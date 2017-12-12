@@ -11,7 +11,7 @@ Instructor:         Dr. David Turner
 Email:              "David Turner" <dturner@csusb.edu>
 Office hours:       Tuesday and Thursday, 3:30 - 5:30, JB 340
 Teaching Assistant: Mark Swoope
-Final Exam:         Thursday, 12:00 - 1:50 PM, JB 358
+Final Exam:         Thursday, March 22, 12:00 - 1:50 PM, JB 358
 ~~~
 
 ## Textbook
