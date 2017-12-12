@@ -1,6 +1,5 @@
 ~~~
 Course:          CSE 202 Introduction to Computer Science II
-School:          CSUSB
 Quarter:         Winter 2018
 Prerequisites:   CSE 201 with grade of C or better
 Lecture:         Tuesday/Thursday 12:00 - 1:15 PM, JB 113
