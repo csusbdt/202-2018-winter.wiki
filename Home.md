@@ -10,3 +10,7 @@
 Lab activities will be comprised of a sequence of development steps
 that shows one way to build a simple video game in C++ that relies on
 [SDL](http://libsdl.org).
+
+## Note
+
+This site is under development.  Will post updates during Winter break.
