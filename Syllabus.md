@@ -1,15 +1,15 @@
 ~~~
-Course:           CSE 202 Introduction to Computer Science II
-School:           CSUSB
-Quarter:          Winter 2018
-Prerequisites:    CSE 201 with grade of C or better
-Lecture:          Tuesday/Thursday 12:00 - 1:15 PM, JB 113
-Lab:              Section 2: Tuesday 1:30 - 3:20 PM, JB 358
-                  Section 3: Thursday 1:30 - 3:20 PM, JB 358
-Website:          https://github.com/csusbdt/202-2018-winter/wiki
-Instructor:       Dr. David Turner
-Email:            "David Turner" <dturner@csusb.edu>
-Office hours:     Tuesday and Thursday, 3:30 - 5:30, JB 340
+Course:             CSE 202 Introduction to Computer Science II
+School:             CSUSB
+Quarter:            Winter 2018
+Prerequisites:      CSE 201 with grade of C or better
+Lecture:            Tuesday/Thursday 12:00 - 1:15 PM, JB 113
+Lab:                Section 2: Tuesday 1:30 - 3:20 PM, JB 358
+                    Section 3: Thursday 1:30 - 3:20 PM, JB 358
+Website:            https://github.com/csusbdt/202-2018-winter/wiki
+Instructor:         Dr. David Turner
+Email:              "David Turner" <dturner@csusb.edu>
+Office hours:       Tuesday and Thursday, 3:30 - 5:30, JB 340
 Teaching Assistant: Mark Swoope
 Final Exam:         Thursday, 12:00 - 1:50 PM, JB 358
 ~~~
@@ -58,7 +58,12 @@ There will be 19 lectures, 9 quizzes, 9 labs, 1 midterm and 1 final exam.
 
 The course grade will be based on the following components.
 
-
+| Component | Percent |
+|-----------|---------|
+| Labs      | 15%     |
+| Quizzes   | 25%     |
+| Midterm   | 25%     |
+| Final     | 35%     |
 
 The normal scale will be used to assign a letter grade.  If percentage scores in the class are low, I will assign a letter grade based on a curve.
 
