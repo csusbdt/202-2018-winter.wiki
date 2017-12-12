@@ -1,16 +1,16 @@
 ~~~
-Course:             CSE 202 Introduction to Computer Science II
-School:             CSUSB
-Quarter:            Winter 2018
-Prerequisites:      CSE 201 with grade of C or better
-Lecture:            Tuesday/Thursday 12:00 - 1:15 PM, JB 113
-Lab:                Section 2: Tuesday 1:30 - 3:20 PM, JB 358
-                    Section 3: Thursday 1:30 - 3:20 PM, JB 358
-Website:            https://github.com/csusbdt/202-2018-winter/wiki
-Instructor:         "David Turner" <dturner@csusb.edu>
-Office hours:       Tuesday and Thursday, 3:30 - 5:30, JB 340
-Teaching Assistant: Mark Swoope
-Final Exam:         Thursday, March 22, 12:00 - 1:50 PM, JB 358
+Course:          CSE 202 Introduction to Computer Science II
+School:          CSUSB
+Quarter:         Winter 2018
+Prerequisites:   CSE 201 with grade of C or better
+Lecture:         Tuesday/Thursday 12:00 - 1:15 PM, JB 113
+Lab:             Section 2: Tuesday 1:30 - 3:20 PM, JB 358
+                 Section 3: Thursday 1:30 - 3:20 PM, JB 358
+Website:         https://github.com/csusbdt/202-2018-winter/wiki
+Instructor:      "David Turner" <dturner@csusb.edu>
+Office hours:    Tuesday and Thursday, 3:30 - 5:30, JB 340
+Assistant:       Mark Swoope
+Final Exam:      Thursday, March 22, 12:00 - 1:50 PM, JB 358
 ~~~
 
 ## Textbook
