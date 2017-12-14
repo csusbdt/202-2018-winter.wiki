@@ -21,3 +21,6 @@ This site is under development.  Will post updates during Winter break.
 |------|-------|
 | 1    | [[Signedness]]<br>[[Integer size modifiers]]<br>[[Floating-point types]]<br>[[Literals]]<br>[[Standard I/O]]<br>[[I/O manipulators]]<br>[[Assignment (simple assignment, addition assignment, etc.)]]<br>[[Increment and decrement]]<br>[[Common mathematical functions]]<br>_[[switch]]_<br>_[[continue]]_<br>_[[break]]_ |
 | 2    | [[Classes]]<br>[[Structures]]<br>[[Conversions (implicit and explicit, casting)]]<br>[[Initialization (Default, value, copy, direct, aggregate)]]<br>[[Constructors (Default, converting, copy)]]<br>[[Copy assignment]]<br>[[Destructor]]<br>[[Lifetime]]<br>[[Operator overloading]]<br>_[[friend]]_<br>[[explicit specifier]] |
+| 3    | [[Header files]]<br>Preprocessor]]<br>[[Compiler flags]]<br>[[Storage duration and linkage – Namespaces]]<br>[[Name lookup]]<br>_[[using]]_<br>_[[using namespace]]_<br>[[Makefiles]] |
+
+
