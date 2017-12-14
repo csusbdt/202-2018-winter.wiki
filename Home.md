@@ -23,4 +23,6 @@ This site is under development.  Will post updates during Winter break.
 | 2    | [[Classes]]<br>[[Structures]]<br>[[Conversions (implicit and explicit, casting)]]<br>[[Initialization (Default, value, copy, direct, aggregate)]]<br>[[Constructors (Default, converting, copy)]]<br>[[Copy assignment]]<br>[[Destructor]]<br>[[Lifetime]]<br>[[Operator overloading]]<br>_[[friend]]_<br>[[explicit specifier]] |
 | 3    | [[Header files]]<br>[[Preprocessor]]<br>[[Compiler flags]]<br>[[Storage duration and linkage – Namespaces]]<br>[[Name lookup]]<br>_[[using]]_<br>_[[using namespace]]_<br>[[Makefiles]] |
 | 4    | [[Arrays]]<br>[[Strings]]<br>[[C-strings]]<br>[[Character classification functions]]<br>[[ASCII chart]]<br>[[Vectors]] |
+| 5    | [[Memory model]]<br>[[Pointers]]<br>[[References]]<br>_[[new]]_<br>_[[delete]]_<br>[[Random number generation]]<br>[[Date and time]] |
+
 
