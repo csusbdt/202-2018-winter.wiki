@@ -19,5 +19,5 @@ This site is under development.  Will post updates during Winter break.
 
 | Week | Topics |
 |------|-------|
-| 1    | [[Signedness]]<br>[[Integer size modifiers]]<br>[[Floating-point types]]<br>[[Literals]]<br>[[Standard I/O]]<br>[[I/O manipulators]]<br>[[Assignment (simple assignment, addition assignment, etc.)]]<br>[[Increment and decrement]]<br>[[Common mathematical functions]]<br>`[[switch]]`<br>__[[continue]]__<br>_[[break]]_ |
+| 1    | [[Signedness]]<br>[[Integer size modifiers]]<br>[[Floating-point types]]<br>[[Literals]]<br>[[Standard I/O]]<br>[[I/O manipulators]]<br>[[Assignment (simple assignment, addition assignment, etc.)]]<br>[[Increment and decrement]]<br>[[Common mathematical functions]]<br>[[`switch`]]<br>__[[continue]]__<br>_[[break]]_ |
 
