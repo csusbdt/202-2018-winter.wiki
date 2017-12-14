@@ -20,4 +20,5 @@ This site is under development.  Will post updates during Winter break.
 | Week | Topics |
 |------|-------|
 | 1    | [[Signedness]]<br>[[Integer size modifiers]]<br>[[Floating-point types]]<br>[[Literals]]<br>[[Standard I/O]]<br>[[I/O manipulators]]<br>[[Assignment (simple assignment, addition assignment, etc.)]]<br>[[Increment and decrement]]<br>[[Common mathematical functions]]<br>_[[switch]]_<br>_[[continue]]_<br>_[[break]]_ |
-
+| 2    | [[Classes]], [[Structures]], [[Conversions (implicit and explicit, casting)]], 
+[[Initialization (Default, value, copy, direct, aggregate) – Constructors (Default, converting, copy)]], [[Copy assignment]], [[Destructor]], [[Lifetime]], [[Operator overloading]], _[[friend]]_, [[explicit specifier]] |
