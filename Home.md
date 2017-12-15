@@ -24,5 +24,6 @@ This site is under development.  Will post updates during Winter break.
 | 3    | [[Header files]]<br>[[Preprocessor]]<br>[[Compiler flags]]<br>[[Storage duration and linkage – Namespaces]]<br>[[Name lookup]]<br>_[[using]]_<br>_[[using namespace]]_<br>[[Makefiles]] |
 | 4    | [[Arrays]]<br>[[Strings]]<br>[[C-strings]]<br>[[Character classification functions]]<br>[[ASCII chart]]<br>[[Vectors]] |
 | 5    | [[Memory model]]<br>[[Pointers]]<br>[[References]]<br>_[[new]]_<br>_[[delete]]_<br>[[Random number generation]]<br>[[Date and time]] |
+| 6    | [[Iterators]]<br>[[STL algorithms]]<br>_[[pair]]_<br>_[[map]]_ |
 
 
