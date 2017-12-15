@@ -11,14 +11,14 @@ POSSIBLE: Lab activities will be comprised of a sequence of development steps
 that shows one way to build a simple video game in C++ that relies on
 [SDL](http://libsdl.org).
 
-## Note
+## Announcements
 
 This site is under development.  Will post updates during Winter break.
 
 ## Lecture Topics
 
 | Week | Topics<br>(C++ keywords are in _italics_.) |
-|------|-------|
+|------|--------------------------------------------|
 | 1    | [[Signedness]]<br>[[Integer size modifiers]]<br>[[Floating-point types]]<br>[[Literals]]<br>[[Standard I/O]]<br>[[I/O manipulators]]<br>[[Assignment (simple assignment, addition assignment, etc.)]]<br>[[Increment and decrement]]<br>[[Common mathematical functions]]<br>_[[switch]]_<br>_[[continue]]_<br>_[[break]]_ |
 | 2    | [[Classes]]<br>[[Structures]]<br>[[Conversions (implicit and explicit, casting)]]<br>[[Initialization (default, value, copy, direct, aggregate)]]<br>[[Constructors (default, converting, copy)]]<br>[[Copy assignment]]<br>[[Destructor]]<br>[[Lifetime]]<br>[[Operator overloading]]<br>_[[friend]]_<br>_[[explicit]]_ |
 | 3    | [[Header files]]<br>[[Preprocessor]]<br>[[Compiler flags]]<br>[[Storage duration and linkage]]<br>[[Namespaces]]<br>[[Name lookup]]<br>_[[using]]_<br>_[[using namespace]]_<br>[[Makefiles]] |
