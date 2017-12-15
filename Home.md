@@ -25,5 +25,8 @@ This site is under development.  Will post updates during Winter break.
 | 4    | [[Arrays]]<br>[[Strings]]<br>[[C-strings]]<br>[[Character classification functions]]<br>[[ASCII chart]]<br>[[Vectors]] |
 | 5    | [[Memory model]]<br>[[Pointers]]<br>[[References]]<br>_[[new]]_<br>_[[delete]]_<br>[[Random number generation]]<br>[[Date and time]] |
 | 6    | [[Iterators]]<br>[[STL algorithms]]<br>_[[pair]]_<br>_[[map]]_ |
+| 7    | [[Derived classes]]<br>[[Virtual functions]]<br>[[Abstract classes]]<br>[[Polymorphic objects]]<br>_[[typeid]]_ |
+
+
 
 
