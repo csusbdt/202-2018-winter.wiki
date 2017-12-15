@@ -17,10 +17,10 @@ This site is under development.  Will post updates during Winter break.
 
 ## Lecture Topics
 
-| Week | Topics |
+| Week | Topics* |
 |------|-------|
 | 1    | [[Signedness]]<br>[[Integer size modifiers]]<br>[[Floating-point types]]<br>[[Literals]]<br>[[Standard I/O]]<br>[[I/O manipulators]]<br>[[Assignment (simple assignment, addition assignment, etc.)]]<br>[[Increment and decrement]]<br>[[Common mathematical functions]]<br>_[[switch]]_<br>_[[continue]]_<br>_[[break]]_ |
-| 2    | [[Classes]]<br>[[Structures]]<br>[[Conversions (implicit and explicit, casting)]]<br>[[Initialization (Default, value, copy, direct, aggregate)]]<br>[[Constructors (Default, converting, copy)]]<br>[[Copy assignment]]<br>[[Destructor]]<br>[[Lifetime]]<br>[[Operator overloading]]<br>_[[friend]]_<br>[[explicit specifier]] |
+| 2    | [[Classes]]<br>[[Structures]]<br>[[Conversions (implicit and explicit, casting)]]<br>[[Initialization (default, value, copy, direct, aggregate)]]<br>[[Constructors (default, converting, copy)]]<br>[[Copy assignment]]<br>[[Destructor]]<br>[[Lifetime]]<br>[[Operator overloading]]<br>_[[friend]]_<br>_[[explicit]]_ |
 | 3    | [[Header files]]<br>[[Preprocessor]]<br>[[Compiler flags]]<br>[[Storage duration and linkage]]<br>[[Namespaces]]<br>[[Name lookup]]<br>_[[using]]_<br>_[[using namespace]]_<br>[[Makefiles]] |
 | 4    | [[Arrays]]<br>[[Strings]]<br>[[C-strings]]<br>[[Character classification functions]]<br>[[ASCII chart]]<br>[[Vectors]] |
 | 5    | [[Memory model]]<br>[[Pointers]]<br>[[References]]<br>_[[new]]_<br>_[[delete]]_<br>[[Random number generation]]<br>[[Date and time]] |
@@ -30,3 +30,4 @@ This site is under development.  Will post updates during Winter break.
 | 9    | [[Enumerations and enumerators]]<br>[[Unions]]<br>[[Bit fields]]<br>[[Bitmasks]]<br>_[[bitset]]_<br>[[Bitwise operators]] |
 | 10   | [[Templates]]<br>[[Allocators]]<br>[[Uninitialized storage functions]] |
 
+\* keywords are in _italics_
