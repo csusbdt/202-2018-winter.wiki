@@ -17,7 +17,7 @@ This site is under development.  Will post updates during Winter break.
 
 ## Lecture Topics
 
-| Week | Topics<br>(Key words are in _italics_.) |
+| Week | Topics<br>(C++ keywords are in _italics_.) |
 |------|-------|
 | 1    | [[Signedness]]<br>[[Integer size modifiers]]<br>[[Floating-point types]]<br>[[Literals]]<br>[[Standard I/O]]<br>[[I/O manipulators]]<br>[[Assignment (simple assignment, addition assignment, etc.)]]<br>[[Increment and decrement]]<br>[[Common mathematical functions]]<br>_[[switch]]_<br>_[[continue]]_<br>_[[break]]_ |
 | 2    | [[Classes]]<br>[[Structures]]<br>[[Conversions (implicit and explicit, casting)]]<br>[[Initialization (default, value, copy, direct, aggregate)]]<br>[[Constructors (default, converting, copy)]]<br>[[Copy assignment]]<br>[[Destructor]]<br>[[Lifetime]]<br>[[Operator overloading]]<br>_[[friend]]_<br>_[[explicit]]_ |
