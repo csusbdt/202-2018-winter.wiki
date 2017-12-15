@@ -5,12 +5,6 @@
     * [C++ language](http://en.cppreference.com/w/cpp/language)
     * [C++ standard libraries](http://en.cppreference.com/w/cpp/header)
 
-## Labs
-
-POSSIBLE: Lab activities will be comprised of a sequence of development steps
-that shows one way to build a simple video game in C++ that relies on
-[SDL](http://libsdl.org).
-
 ## Announcements
 
 This site is under development.  Will post updates during Winter break.
@@ -30,3 +24,8 @@ This site is under development.  Will post updates during Winter break.
 | 9    | [[Enumerations and enumerators]]<br>[[Unions]]<br>[[Bit fields]]<br>[[Bitmasks]]<br>_[[bitset]]_<br>[[Bitwise operators]] |
 | 10   | [[Templates]]<br>[[Allocators]]<br>[[Uninitialized storage functions]] |
 
+## Labs
+
+POSSIBLE: Lab activities will be comprised of a sequence of development steps
+that shows one way to build a simple video game in C++ that relies on
+[SDL](http://libsdl.org).
