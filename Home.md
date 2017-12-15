@@ -26,4 +26,5 @@ This site is under development.  Will post updates during Winter break.
 | 5    | [[Memory model]]<br>[[Pointers]]<br>[[References]]<br>_[[new]]_<br>_[[delete]]_<br>[[Random number generation]]<br>[[Date and time]] |
 | 6    | [[Iterators]]<br>[[STL algorithms]]<br>_[[pair]]_<br>_[[map]]_ |
 | 7    | [[Derived classes]]<br>[[Virtual functions]]<br>[[Abstract classes]]<br>[[Polymorphic objects]]<br>_[[typeid]]_<br>_[[type_info]]_<br>_[[dynamic_cast]]_ |
-| 8    | 
+| 8    | [[File I/O]]<br>[[String I/O]]<br>_[[rename]]_<br>_[[remove]]<br>_[[tmpnam]]_<br>[[C-style I/O]] |
+
