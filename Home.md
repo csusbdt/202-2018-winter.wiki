@@ -28,3 +28,5 @@ This site is under development.  Will post updates during Winter break.
 | 7    | [[Derived classes]]<br>[[Virtual functions]]<br>[[Abstract classes]]<br>[[Polymorphic objects]]<br>_[[typeid]]_<br>_[[type_info]]_<br>_[[dynamic_cast]]_ |
 | 8    | [[File I/O]]<br>[[String I/O]]<br>_[[rename]]_<br>_[[remove]]_<br>_[[tmpnam]]_<br>[[C-style I/O]] |
 | 9    | [[Enumerations and enumerators]]<br>[[Unions]]<br>[[Bit fields]]<br>[[Bitmasks]]<br>_[[bitset]]_<br>[[Bitwise operators]] |
+| 10   | [[Templates]]<br>[[Allocators]]<br>[[Uninitialized storage functions]] |
+
