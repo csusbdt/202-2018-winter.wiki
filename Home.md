@@ -1,13 +1,13 @@
+## Announcements
+
+This site is under development.  Will post updates during Winter break.
+
 ## References
 
 * [[Syllabus]]
 * [http://en.cppreference.com/w/](http://en.cppreference.com/w/)
     * [C++ language](http://en.cppreference.com/w/cpp/language)
     * [C++ standard libraries](http://en.cppreference.com/w/cpp/header)
-
-## Announcements
-
-This site is under development.  Will post updates during Winter break.
 
 ## Lecture Topics
 
