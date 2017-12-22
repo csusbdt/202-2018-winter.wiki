@@ -1,14 +1,19 @@
-## Announcements
-
-This site is under development.  Will post updates during Winter break.
+Go to [CSE 202 2018 Winter](https://protovision.github.io/cse_202_winter_2018/)
+for course instructions.
 
 ## References
 
-* [[Syllabus]]
 * [http://en.cppreference.com/w/](http://en.cppreference.com/w/)
     * [C++ language](http://en.cppreference.com/w/cpp/language)
     * [C++ standard libraries](http://en.cppreference.com/w/cpp/header)
 
+## Lvalues and rvalues
+
+C++ expressions evaluate to values.  When the value goes into a register,
+it is called an _rvalue_; and when it goes into addressable memory,
+it is called an _lvalue_.
+
+<!--
 ## Lecture Topics
 
 | Week | Topics<br>(C++ keywords are in _italics_.) |
@@ -23,15 +28,4 @@ This site is under development.  Will post updates during Winter break.
 | 8    | [[File I/O]]<br>[[String I/O]]<br>_[[rename]]_<br>_[[remove]]_<br>_[[tmpnam]]_<br>[[C-style I/O]] |
 | 9    | [[Enumerations and enumerators]]<br>[[Unions]]<br>[[Bit fields]]<br>[[Bitmasks]]<br>_[[bitset]]_<br>[[Bitwise operators]] |
 | 10   | [[Templates]]<br>[[Allocators]]<br>[[Uninitialized storage functions]] |
-
-## Labs
-
-POSSIBLE: Lab activities will be comprised of a sequence of development steps
-that shows one way to build a simple video game in C++ that relies on
-[SDL](http://libsdl.org).
-
-## Notes
-
-C++ expressions evaluate to values.  When the value goes into a register,
-it is called an _rvalue_; and when it goes into addressable memory,
-it is called an _lvalue_.
+-->
