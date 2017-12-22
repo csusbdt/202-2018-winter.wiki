@@ -1,6 +1,7 @@
 Go to [CSE 202 2018 Winter](https://protovision.github.io/cse_202_winter_2018/)
 for course instructions.
 
+<!--
 ## References
 
 * [http://en.cppreference.com/w/](http://en.cppreference.com/w/)
@@ -13,7 +14,6 @@ C++ expressions evaluate to values.  When the value goes into a register,
 it is called an _rvalue_; and when it goes into addressable memory,
 it is called an _lvalue_.
 
-<!--
 ## Lecture Topics
 
 | Week | Topics<br>(C++ keywords are in _italics_.) |
