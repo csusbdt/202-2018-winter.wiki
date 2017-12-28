@@ -11,7 +11,10 @@ Stream insertion and extraction operators evaluate to their left hand sides, whi
 std::cout << "Hi " << name << std::endl;
 ~~~
 
-Another thing to remember is that when used in expressions that require a boolean value, input streams convert to boolean false when they are at end of the stream or in a fail state.  For this reason, the following types of loops can be written.
+Another thing to remember is that when used in expressions 
+that require a boolean value, input streams convert to boolean false 
+when they are in a fail state or at end of the stream. 
+For this reason, the following types of loops can be written.
 
 ~~~
 // Read doubles until input error or end of stream.
