@@ -1,8 +1,9 @@
 Go to [CSE 202 2018 Winter](https://protovision.github.io/cse_202_winter_2018/)
 for course instructions.
 
+__Additional Lecture Notes:__
 
-Notes:
+[Standard I/O](https://protovision.github.io/cse_202_winter_2018/notes/n3/n3.html)
 
 Stream insertion and extraction operators evaluate to their left hand sides, which allows for the following types of cascading operations.
 
@@ -10,12 +11,13 @@ Stream insertion and extraction operators evaluate to their left hand sides, whi
 std::cout << "Hi " << name << std::endl;
 ~~~
 
-Another thing to remember is that when used in expressions that require a boolean value, input streams convert to boolean false when they are at end of stream or in a fail state.  For this reason, the following types of loops can be written.
+Another thing to remember is that when used in expressions that require a boolean value, input streams convert to boolean false when they are at end of the stream or in a fail state.  For this reason, the following types of loops can be written.
 
 ~~~
+// Read doubles until input error or end of stream.
 double x;
-while (std::cin >> x) { // Reads doubles until input error or end of stream.
-    std::cout << std::sqrt(x) << std::endl;
+while (std::cin >> x) { 
+    // Do something with x.
 }
 ~~~
 
