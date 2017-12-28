@@ -13,7 +13,8 @@ std::cout << "Hi " << name << std::endl;
 
 Another thing to remember is that when used in expressions 
 that require a boolean value, input streams convert to boolean false 
-when they are in a fail state or at end of the stream. 
+when they are in a fail state or at end of the stream
+and convert to boolean true otherwise. 
 For this reason, the following types of loops can be written.
 
 ~~~
