@@ -1,7 +1,7 @@
 Go to [CSE 202 2018 Winter](https://protovision.github.io/cse_202_winter_2018/)
 for course instructions.
 
-__Additional Lecture Notes:__
+__Additional Notes:__
 
 [Standard I/O](https://protovision.github.io/cse_202_winter_2018/notes/n3/n3.html)
 
