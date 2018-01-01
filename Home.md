@@ -18,8 +18,8 @@ Make sure you memorize the string operations in
 
 __Quiz 4__
 
-The definition of _x_ in the following code is OK because it is initialized to 0
-before the assignment operation executes.
+The results of the following program are predictable because
+_x_ is initialized to 0 before the assignment operation executes.
 
 ~~~
 #include <iostream>
