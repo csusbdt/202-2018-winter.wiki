@@ -16,6 +16,20 @@ __Quiz 3__
 Make sure you memorize the string operations in
 [Strings](https://protovision.github.io/cse_202_winter_2018/notes/n8/n8.html)
 
+__Quiz 4__
+
+The definition of _x_ in the following code is OK because it is initialized to 0
+before the assignment operation executes.
+
+~~~
+#include <iostream>
+
+int x = x;
+
+int main () {
+  std::cout << x << std::endl; 
+}
+~~~
 
 
 <!--
