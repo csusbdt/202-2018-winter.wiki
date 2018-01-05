@@ -14,7 +14,7 @@ Final Exam:      Thursday, March 22, 12:00 - 1:50 PM, JB 358
 
 ## Textbook
 
-The course reference is [cppreference.com](http://cppreference.com).
+The course reference is [http://en.cppreference.com/w/](http://en.cppreference.com/w/).
 
 If this site is difficult for you to use, you may want to read a classic hardcopy text
 such as _Big C++_ by Cay Horstmann or other textbook on C++.
