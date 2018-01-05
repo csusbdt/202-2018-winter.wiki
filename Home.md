@@ -61,17 +61,15 @@ int main() {
 
 [Random number generation](https://protovision.github.io/cse_202_winter_2018/notes/n16/n16.html)
 
-A random number engine produces 
-
-A probability distribution uses a random number engine to produce random numbers.
-A random number engine produces rando
+TODO
 
 A [std::random_device](http://en.cppreference.com/w/cpp/numeric/random/random_device/random_device)
-represents a source of random values.  You can either rely on a default random device or specify one
+represents a source of random values. You can either rely on a default random device or specify one
 by passing its name into the std::random_device constructor.
 
 
-<!--
+
+
 ## References
 
 * [http://en.cppreference.com/w/](http://en.cppreference.com/w/)
@@ -83,6 +81,12 @@ by passing its name into the std::random_device constructor.
 C++ expressions evaluate to values.  When the value goes into a register,
 it is called an _rvalue_; and when it goes into addressable memory,
 it is called an _lvalue_.
+
+
+
+
+
+<!--
 
 ## Lecture Topics
 
