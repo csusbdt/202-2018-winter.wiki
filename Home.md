@@ -5,7 +5,7 @@ __Additional Notes:__
 
 __macros__
 
-[Macros]((https://gcc.gnu.org/onlinedocs/cpp/Macros.html)) are named code fragments 
+[Macros](https://gcc.gnu.org/onlinedocs/cpp/Macros.html) are named code fragments 
 that are used to insert simple values or to insert parametrized code fragments.
 The following program illustrates object-like macros and function-like macros.
 
