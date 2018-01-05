@@ -5,12 +5,20 @@ __Additional Notes:__
 
 [Preprocessor](https://protovision.github.io/cse_202_winter_2018/notes/n14/n14.html)
 
-[Macros](https://gcc.gnu.org/onlinedocs/cpp/Macros.html) are named code fragments 
-that are used to insert simple values or to insert parametrized code fragments.
+Macros are named expressions that the preprocessor uses to insert code prior to compilation.
+There are 2 types of macros: object-like and function-like.
+Object-like macros associate a simple name with a string
+and function-like macros associate a parametrized name with a 
+parametrized string.
 The following program illustrates object-like macros and function-like macros.
 
 ~~~
-// This program print "Hello, world!" four times.
+// This program illustrates object-like and function-like macros.
+//
+// In the code, OBJ is an object-like macro and FUNC(a) is a 
+// function-like macro.
+//
+// This program prints "Hello, world!" four times.
 
 #include <iostream>
 
