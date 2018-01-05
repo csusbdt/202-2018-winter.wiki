@@ -24,10 +24,6 @@ used by computer programmers to get answers to technical questions.
 It contains a lot of material on the C++ language.
 This site may come in handy for you at some point.
 
-## Course Format
-
-There will be 19 lectures, 9 quizzes, 9 labs, 1 midterm and 1 final exam.
-
 ## Learning Objectives
 
 * Learn how to work from the Linux command line.
