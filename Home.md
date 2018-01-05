@@ -14,8 +14,8 @@ The following program illustrates object-like macros and function-like macros.
 
 #include <iostream>
 
-#define OBJ  "Hello, world!"
-#define FUNC(a) std::cout << a << std::endl;
+#define OBJ      "Hello, world!"
+#define FUNC(a)  std::cout << a << std::endl;
 
 int main() {
         std::cout << "Hello, world!" << std::endl;
