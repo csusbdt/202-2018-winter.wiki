@@ -3,34 +3,6 @@ for course instructions.
 
 __Additional Notes:__
 
-[Preprocessor](https://protovision.github.io/cse_202_winter_2018/notes/n14/n14.html)
-
-Macros are named expressions that the preprocessor uses to insert code prior to compilation.
-There are 2 types of macros: object-like and function-like.
-Object-like macros associate a simple name with a string
-and function-like macros associate a parametrized name with a 
-parametrized string.
-The following program illustrates object-like macros and function-like macros.
-
-~~~
-// This program illustrates object-like and function-like macros.
-//
-// In the code, OBJ is an object-like macro and FUNC(a) is a 
-// function-like macro.
-
-#include <iostream>
-
-#define OBJ      "Hello, world!"
-#define FUNC(a)  std::cout << a << std::endl;
-
-int main() {
-        std::cout << "Hello, world!" << std::endl;  // Prints "Hello, world!"
-        std::cout << OBJ << std::endl;              // Prints "Hello, world!"
-        FUNC("Hello, world!")                       // Prints "Hello, world!"
-        FUNC(OBJ)                                   // Prints "Hello, world!"
-}
-~~~
-
 [Standard I/O](https://protovision.github.io/cse_202_winter_2018/notes/n3/n3.html)
 
 Stream insertion and extraction operators evaluate to their left hand sides, which allows for the following types of cascading operations.
@@ -59,6 +31,33 @@ int main () {
 }
 ~~~
 
+[Preprocessor](https://protovision.github.io/cse_202_winter_2018/notes/n14/n14.html)
+
+Macros are named expressions that the preprocessor uses to insert code prior to compilation.
+There are 2 types of macros: object-like and function-like.
+Object-like macros associate a simple name with a string
+and function-like macros associate a parametrized name with a 
+parametrized string.
+The following program illustrates object-like macros and function-like macros.
+
+~~~
+// This program illustrates object-like and function-like macros.
+//
+// In the code, OBJ is an object-like macro and FUNC(a) is a 
+// function-like macro.
+
+#include <iostream>
+
+#define OBJ      "Hello, world!"
+#define FUNC(a)  std::cout << a << std::endl;
+
+int main() {
+        std::cout << "Hello, world!" << std::endl;  // Prints "Hello, world!"
+        std::cout << OBJ << std::endl;              // Prints "Hello, world!"
+        FUNC("Hello, world!")                       // Prints "Hello, world!"
+        FUNC(OBJ)                                   // Prints "Hello, world!"
+}
+~~~
 
 <!--
 ## References
