@@ -3,6 +3,28 @@ for course instructions.
 
 __Additional Notes:__
 
+__macros__
+
+[Macros]((https://gcc.gnu.org/onlinedocs/cpp/Macros.html)) are named code fragments 
+that are used to insert simple values or to insert parametrized code fragments.  
+The following program illustrates object-like macros and function-like macros.
+
+~~~
+// This program print "Hello, world!" four times.
+
+#include <iostream>
+
+#define OBJ  "Hello, world!"
+#define FUNC(a) std::cout << a << std::endl;
+
+int main() {
+        std::cout << "Hello, world!" << std::endl;
+        std::cout << OBJ << std::endl;
+        FUNC("Hello, world!")
+        FUNC(OBJ)
+}
+~~~
+
 [Standard I/O](https://protovision.github.io/cse_202_winter_2018/notes/n3/n3.html)
 
 Stream insertion and extraction operators evaluate to their left hand sides, which allows for the following types of cascading operations.
