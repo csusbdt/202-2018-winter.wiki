@@ -27,10 +27,10 @@ The following program illustrates object-like macros and function-like macros.
 
 int main() {
         // The following 4 lines produce identical results.
-        std::cout << "Hello, world!" << std::endl;
-        std::cout << OBJ << std::endl;
-        FUNC("Hello, world!")
-        FUNC(OBJ)
+        std::cout << "Hello, world!" << std::endl;  // Prints "Hello, world!"
+        std::cout << OBJ << std::endl;              // Prints "Hello, world!"
+        FUNC("Hello, world!")                       // Prints "Hello, world!"
+        FUNC(OBJ)                                   // Prints "Hello, world!"
 }
 ~~~
 
