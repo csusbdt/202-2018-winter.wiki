@@ -17,8 +17,6 @@ The following program illustrates object-like macros and function-like macros.
 //
 // In the code, OBJ is an object-like macro and FUNC(a) is a 
 // function-like macro.
-//
-// This program prints "Hello, world!" four times.
 
 #include <iostream>
 
@@ -26,7 +24,6 @@ The following program illustrates object-like macros and function-like macros.
 #define FUNC(a)  std::cout << a << std::endl;
 
 int main() {
-        // The following 4 lines produce identical results.
         std::cout << "Hello, world!" << std::endl;  // Prints "Hello, world!"
         std::cout << OBJ << std::endl;              // Prints "Hello, world!"
         FUNC("Hello, world!")                       // Prints "Hello, world!"
