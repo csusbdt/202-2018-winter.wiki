@@ -1,3 +1,4 @@
+<!--
 ~~~
 Course:          CSE 202 Introduction to Computer Science II
 Quarter:         Winter 2018
@@ -97,3 +98,4 @@ See the CSUSB Bulletin of Courses for the University's policies on course withdr
 ## Computer Science and Engineering Club
 
 The Computer Science and Engineering Club is a student-run organization that uses a combination of email and campus meetings to plan events, ask and answer technical questions, post job and internship openings, and discuss other topics of interest to computing majors at CSUSB. Club-sponsored events include seminars, workshops, tutoring and fun activities.
+-->
