@@ -78,7 +78,7 @@ by passing its name into the std::random_device constructor.
 
 ## Lvalues and rvalues
 
-C++ expressions evaluate to values.  When the value goes into a register,
+C++ expressions evaluate to values.  When a value goes into a register,
 it is called an _rvalue_; and when it goes into addressable memory,
 it is called an _lvalue_.
 
