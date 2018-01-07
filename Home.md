@@ -18,7 +18,7 @@ Make sure you memorize the string operations in
 
 __Quiz 4__
 
-The results of the following program are predictable because
+The results of the following program is predictable because
 _x_ is initialized to 0 before the assignment operation executes.
 
 ~~~
