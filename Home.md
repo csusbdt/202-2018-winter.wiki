@@ -9,9 +9,6 @@ In C++, the term _object_ refers to a contiguous region of storage.
 
 A named object is referred to as a _variable_.
 
-The declaration
-
-Definition versus declaration.
 
 ## Lvalues and rvalues
 
