@@ -3,6 +3,12 @@ for course instructions.
 
 __Additional Notes:__
 
+## Lvalues and rvalues
+
+C++ expressions evaluate to values.  When a value goes into a register,
+it is called an _rvalue_; and when it goes into addressable memory,
+it is called an _lvalue_.
+
 [Standard I/O](https://protovision.github.io/cse_202_winter_2018/notes/n3/n3.html)
 
 Stream insertion and extraction operators evaluate to their left hand sides, which allows for the following types of cascading operations.
@@ -75,12 +81,6 @@ by passing its name into the std::random_device constructor.
 * [http://en.cppreference.com/w/](http://en.cppreference.com/w/)
     * [C++ language](http://en.cppreference.com/w/cpp/language)
     * [C++ standard libraries](http://en.cppreference.com/w/cpp/header)
-
-## Lvalues and rvalues
-
-C++ expressions evaluate to values.  When a value goes into a register,
-it is called an _rvalue_; and when it goes into addressable memory,
-it is called an _lvalue_.
 
 
 
