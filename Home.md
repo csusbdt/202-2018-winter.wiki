@@ -5,13 +5,6 @@ __Additional Notes:__
 
 [[Vi]]
 
-## Lecture 1
-
-In C++, the term _object_ refers to a contiguous region of storage.
-
-A named object is referred to as a _variable_.
-
-
 ## Lvalues and rvalues
 
 C++ expressions evaluate to values.  When a value goes into a register,
