@@ -3,7 +3,9 @@ for course instructions.
 
 __Additional Notes:__
 
-[[Vi]]
+* [CSE 201 Command Line Lab](https://github.com/csusbdt/201-2017-fall/wiki/Command-Line)
+* [Codecademy command line tutorial](https://www.codecademy.com/learn/learn-the-command-line)
+* [[Vi]]
 
 ## Lvalues and rvalues
 
