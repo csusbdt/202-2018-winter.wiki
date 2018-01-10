@@ -3,6 +3,8 @@ for course instructions.
 
 __Additional Notes:__
 
+[[Vi]]
+
 ## Lecture 1
 
 In C++, the term _object_ refers to a contiguous region of storage.
