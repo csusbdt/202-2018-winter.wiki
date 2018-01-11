@@ -3,6 +3,9 @@ for course instructions.
 
 __Additional Notes:__
 
+* [http://en.cppreference.com/w/](http://en.cppreference.com/w/)
+    * [C++ language](http://en.cppreference.com/w/cpp/language)
+    * [C++ standard libraries](http://en.cppreference.com/w/cpp/header)
 * [CSE 201 Command Line Lab](https://github.com/csusbdt/201-2017-fall/wiki/Command-Line)
 * [Codecademy command line tutorial](https://www.codecademy.com/learn/learn-the-command-line)
 * [[Vi]]
@@ -68,23 +71,6 @@ int main() {
         FUNC(OBJ)                                   // Prints "Hello, world!"
 }
 ~~~
-
-[Random number generation](https://protovision.github.io/cse_202_winter_2018/notes/n16/n16.html)
-
-TODO
-
-A [std::random_device](http://en.cppreference.com/w/cpp/numeric/random/random_device/random_device)
-represents a source of random values. You can either rely on a default random device or specify one
-by passing its name into the std::random_device constructor.
-
-
-
-
-## References
-
-* [http://en.cppreference.com/w/](http://en.cppreference.com/w/)
-    * [C++ language](http://en.cppreference.com/w/cpp/language)
-    * [C++ standard libraries](http://en.cppreference.com/w/cpp/header)
 
 
 
