@@ -24,10 +24,13 @@ Stream insertion and extraction operators evaluate to their left hand sides, whi
 std::cout << "Hi " << name << std::endl;
 ~~~
 
-__Quiz 3__
+## Sleeping
 
-Make sure you memorize the string operations in
-[Strings](https://protovision.github.io/cse_202_winter_2018/notes/n8/n8.html)
+To pause for 3 seconds, do the following.
+
+~~~
+system("sleep 3");
+~~~
 
 __Quiz 4__
 
