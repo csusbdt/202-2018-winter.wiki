@@ -12,11 +12,13 @@ __Additional Notes:__
 
 ## Memory leaks
 
-Use _valgrind_ for stats on memory leaks.
+Use _valgrind_ under Linux for stats on memory leaks.
 
 ~~~
 valgrind ./a.out
 ~~~
+
+For mac, see https://stackoverflow.com/questions/40650338/valgrind-on-macos-sierra
 
 ## Lvalues and rvalues
 
