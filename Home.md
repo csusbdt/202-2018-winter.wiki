@@ -18,7 +18,16 @@ Use _valgrind_ under Linux for stats on memory leaks.
 valgrind ./a.out
 ~~~
 
-For mac, see https://stackoverflow.com/questions/40650338/valgrind-on-macos-sierra
+I read that valgrind now works under OS X.  See [stackoverflow](https://stackoverflow.com/questions/40650338/valgrind-on-macos-sierra) for details.  Based on this discussion, I decided to install from the development source.
+
+~~~
+git clone git://sourceware.org/git/valgrind.git
+cd valgrind
+./autogen.sh
+./configure
+make
+sudo make install
+~~~
 
 ## Lvalues and rvalues
 
