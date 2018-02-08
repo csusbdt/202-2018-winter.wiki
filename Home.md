@@ -10,6 +10,14 @@ __Additional Notes:__
 * [Codecademy command line tutorial](https://www.codecademy.com/learn/learn-the-command-line)
 * [[Vi]]
 
+## Memory leaks
+
+Use _valgrind_ for stats on memory leaks.
+
+~~~
+valgrind ./a.out
+~~~
+
 ## Lvalues and rvalues
 
 C++ expressions evaluate to values.  When a value goes into a register,
